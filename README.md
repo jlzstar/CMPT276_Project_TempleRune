@@ -1,4 +1,5 @@
 # CMPT276F25_Group4
+## This repository is a personal copy of a university course project (historical commits are not preserved)
 
 # 🏺 Temple Runes
 
